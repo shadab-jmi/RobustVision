@@ -1,0 +1,13 @@
+run_id,seed,target,config,status,device,started_utc,updated_utc,checkpoint,training_coverage,evaluation_coverage,failure_reason
+R-S-seed42,42,P1,config.yaml,completed,Tesla T4,2026-12-11T12:04:02.475520+00:00,2026-12-11T12:24:22.333890+00:00,R-S-seed42/best.pt,20 epochs; 45000 train; 5000 validation,clean + 75/75,
+C-S-seed42,42,P1,config.yaml,completed,Tesla T4,2026-12-11T12:46:58.640500+00:00,2026-12-11T12:51:38.877109+00:00,C-S-seed42/best.pt,20 epochs; 45000 train; 5000 validation,clean + 75/75,
+R-A-seed42,42,P1,config.yaml,completed,Tesla T4,2026-12-11T12:57:05.370943+00:00,2026-12-11T13:22:35.165204+00:00,R-A-seed42/best.pt,20 epochs; 45000 train; 5000 validation,clean + 75/75,
+C-A-seed42,42,P1,config.yaml,completed,Tesla T4,2026-12-11T13:26:28.996348+00:00,2026-12-11T13:36:08.838654+00:00,C-A-seed42/best.pt,20 epochs; 45000 train; 5000 validation,clean + 75/75,
+R-S-seed123,123,P2,config.yaml,completed,Tesla T4,2026-12-11T13:53:24.170088+00:00,2026-12-11T14:13:49.267086+00:00,R-S-seed123/best.pt,20 epochs; 45000 train; 5000 validation,clean + 75/75,
+C-S-seed123,123,P2,config.yaml,completed,Tesla T4,2026-12-11T14:18:06.724870+00:00,2026-12-11T14:22:58.486331+00:00,C-S-seed123/best.pt,20 epochs; 45000 train; 5000 validation,clean + 75/75,
+R-A-seed123,123,P2,config.yaml,completed,Tesla T4,2026-12-11T14:55:15.497426+00:00,2026-12-11T15:19:43.747167+00:00,R-A-seed123/best.pt,20 epochs; 45000 train; 5000 validation,clean + 75/75,
+C-A-seed123,123,P2,config.yaml,completed,Tesla T4,2026-12-11T16:02:13.197732+00:00,2026-12-11T16:12:18.823645+00:00,C-A-seed123/best.pt,20 epochs; 45000 train; 5000 validation,clean + 75/75,
+R-S-seed2026,2026,P2,config.yaml,completed,Tesla T4,2026-12-11T15:34:40.298664+00:00,2026-12-11T15:56:38.736220+00:00,R-S-seed2026/best.pt,20 epochs; 45000 train; 5000 validation,clean + 75/75,
+C-S-seed2026,2026,P2,config.yaml,completed,Tesla T4,2026-12-11T16:06:56.243596+00:00,2026-12-11T16:12:01.700244+00:00,C-S-seed2026/best.pt,20 epochs; 45000 train; 5000 validation,clean + 75/75,
+R-A-seed2026,2026,P2,config.yaml,completed,Tesla T4,2026-12-11T15:34:40.258249+00:00,2026-12-11T16:02:01.349406+00:00,R-A-seed2026/best.pt,20 epochs; 45000 train; 5000 validation,clean + 75/75,
+C-A-seed2026,2026,P2,config.yaml,completed,Tesla T4,2026-12-11T15:56:51.881659+00:00,2026-12-11T16:06:52.647725+00:00,C-A-seed2026/best.pt,20 epochs; 45000 train; 5000 validation,clean + 75/75,

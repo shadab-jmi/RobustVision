@@ -1,0 +1,14 @@
+{
+  "run_id": "C-S-seed123",
+  "checkpoint_sha256": "c0c87d09c3d4a1c00699dcc115c265a13d8093fc719c34a07e96d7d4c9b9adee",
+  "temperature": 1.0350390033983965,
+  "fit_status": "success",
+  "validation_count": 5000,
+  "validation_nll_before": 0.5723992696194727,
+  "validation_nll_after": 0.5719975772004398,
+  "split_sha256": "25b0ffa770ca9cf1c1b8bdf1665e35d842be31f1e28722e5cca2a29111ccc329",
+  "training_revision": "e5cfdf08d3503ee865e32c178d680a7209a757a9",
+  "evaluation_device": "cuda",
+  "evaluation_python": "3.13.16",
+  "evaluation_torch": "2.11.0+cu130"
+}

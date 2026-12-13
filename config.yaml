@@ -1,0 +1,9 @@
+model: cnn
+policy: standard
+seed: 42
+epochs: 20
+batch_size: 128
+lr: 0.05
+momentum: 0.9
+weight_decay: 0.0005
+workers: 0
